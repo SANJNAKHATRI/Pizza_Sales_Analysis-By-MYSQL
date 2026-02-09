@@ -30,6 +30,9 @@ The objective of this project is to perform an in-depth pizza sales analysis usi
 - To strengthen hands-on skills in joins, aggregations, subqueries, window functions, and date-time analysis using MySQL.
 This project demonstrates the ability to use SQL for end-to-end sales analytics, from basic data retrieval to advanced revenue analysis.
 
+## Tools & Skills Used:
+MySQL, SQL Queries, Data Aggregation, Data Filtering, Joins, Subqueries, CTEs, Business Analytics, Sales Analysis
+
 ## Conclusion
 This project highlights the practical application of MySQL in performing comprehensive sales analysis. By leveraging SQL queries from basic to advanced levels, valuable insights were obtained regarding customer preferences, peak order times, top-performing pizzas, and revenue distribution across categories. The findings support informed decision-making for menu optimization, inventory management, and business growth, while also demonstrating strong proficiency in SQL, data analysis, and problem-solving.
 
